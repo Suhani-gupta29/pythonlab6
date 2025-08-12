@@ -1,0 +1,4 @@
+pandas
+plotly
+# streamlit is installed by default on Streamlit Cloud; include it only if you want to pin a version
+# streamlit==1.XX.X   # optional
